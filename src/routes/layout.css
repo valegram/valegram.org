@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+:root {
+	text-rendering: geometricPrecision;
+	image-rendering: optimizeQuality;
+	shape-rendering: geometricPrecision;
+	-webkit-font-smoothing: subpixel-antialiased;
+	-moz-osx-font-smoothing: grayscale;
+	font-synthesis: none;
+}
+
+:is(a, .link):not(.disabled) {
+	@apply text-[#0088CC] hover:underline;
+}
+
+:is(a, .link).disabled {
+	@apply text-[#aaa] select-none;
+}
+
+@theme {
+	--breakpoint-xxs: 20rem;
+	--breakpoint-xs: 24rem;
+	--breakpoint-px480: 30rem;
+}

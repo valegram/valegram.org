@@ -1,0 +1,26 @@
+{
+	"editor.codeActionsOnSave": {
+		"source.fixAll.eslint": "explicit"
+	},
+	"editor.defaultFormatter": "esbenp.prettier-vscode",
+	"editor.detectIndentation": false,
+	"editor.formatOnSave": true,
+	"editor.indentSize": "tabSize",
+	"editor.quickSuggestions": {
+		"strings": true
+	},
+	"editor.tabCompletion": "on",
+	"eslint.validate": ["javascript", "typescript", "svelte"],
+	"files.associations": {
+		"*.css": "tailwindcss"
+	},
+	"[javascript]": {
+		"editor.defaultFormatter": "esbenp.prettier-vscode"
+	},
+	"[typescript]": {
+		"editor.defaultFormatter": "esbenp.prettier-vscode"
+	},
+	"[svelte]": {
+		"editor.defaultFormatter": "esbenp.prettier-vscode"
+	}
+}
