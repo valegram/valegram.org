@@ -10,7 +10,7 @@
 			<h2>Independent reproducible builds</h2>
 			<p>
 				Valegram is reproducible, meaning all releases can be rebuilt from the
-				<a href="https://git.hloth.dev/valegram">source code</a>. Two
+				<a href="https://git.valegram.org/valegram">source code</a>. Two
 				independent CI machines rebuild each release and a GitHub runner does it
 				as well, adding
 				<a href="https://github.com/valegram/valegram-android/attestations/">
@@ -26,7 +26,7 @@
 			<p>
 				Valegram does not add any features or anything else beside its set goal
 				— remove bullshit from Telegram. You can <a
-					href="https://git.hloth.dev/valegram/valegram-android/compare/upstream...master"
+					href="https://git.valegram.org/valegram/valegram-android/compare/upstream...master"
 				>
 					audit the entire diff
 				</a> in one evening or feed it to your favorite AI.

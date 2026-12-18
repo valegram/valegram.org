@@ -8,7 +8,7 @@
 <div class="flex w-full max-w-3xl justify-center sm:justify-between">
 	<div class="flex flex-col gap-2 text-sm xxs:gap-4 xxs:text-base">
 		<a
-			href="https://git.hloth.dev/valegram/valegram-android/releases"
+			href="https://git.valegram.org/valegram/valegram-android/releases/latest"
 			class="link"
 		>
 			<AndroidIcon />
@@ -34,7 +34,7 @@
 			<SoonBadge />
 		</span>
 		<a
-			href="https://git.hloth.dev/valegram/valegram-android/releases"
+			href="https://git.valegram.org/valegram/"
 			class="link"
 		>
 			View source code
