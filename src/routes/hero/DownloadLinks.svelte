@@ -49,6 +49,14 @@
 	.link {
 		@apply flex h-6.75 w-fit flex-row items-center gap-2.5;
 
+		& > :global(svg) {
+			@apply w-5.5 shrink-0;
+		}
+
+		&:not(:has(> :global(svg))) {
+			@apply pl-8;
+		}
+
 		&:not(.disabled) :global(svg) {
 			@apply text-[#1086D7];
 		}

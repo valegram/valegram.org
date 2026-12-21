@@ -4,6 +4,6 @@
 	@reference "../routes/layout.css";
 
 	.soon {
-		@apply rounded-md bg-[#aaa] px-1 pb-0.5 text-sm leading-4 font-light tracking-wide text-white select-none;
+		@apply rounded bg-[#aaa] px-1.5 pb-px text-xs leading-4 font-medium tracking-wide text-white select-none;
 	}
 </style>

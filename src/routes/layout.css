@@ -9,8 +9,16 @@
 	font-synthesis: none;
 }
 
+:where(h1, h2, h3) {
+	text-wrap: balance;
+}
+
+:where(p) {
+	text-wrap: pretty;
+}
+
 :is(a, .link):not(.disabled) {
-	@apply text-[#0088CC] hover:underline;
+	@apply text-link underline-offset-[0.15em] hover:underline;
 }
 
 :is(a, .link).disabled {
@@ -21,4 +29,8 @@
 	--breakpoint-xxs: 20rem;
 	--breakpoint-xs: 24rem;
 	--breakpoint-px480: 30rem;
+
+	--color-ink: #4a422d;
+	--color-muted: #767676;
+	--color-link: #0088cc;
 }

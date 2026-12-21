@@ -4,7 +4,7 @@
 	import img09 from "./09.avif";
 </script>
 
-<div class="flex flex-col items-center gap-12 px480:gap-8 px-6 xs:px-8">
+<div class="flex flex-col items-center gap-12 px-4 xs:px-6 px480:gap-8">
 	<div class="claim">
 		<div>
 			<h2>Independent reproducible builds</h2>
@@ -54,14 +54,14 @@
 		@apply flex w-full max-w-3xl items-center justify-between gap-6 max-px480:flex-col px480:gap-10 sm:gap-12;
 
 		& > div {
-			@apply flex flex-col gap-4;
+			@apply flex flex-col gap-2;
 
 			h2 {
-				@apply text-xl leading-tight font-semibold tracking-normal sm:text-2xl;
+				@apply text-lg leading-[1.2] font-semibold tracking-[-0.01em] text-ink sm:text-xl;
 			}
 
 			p {
-				@apply max-w-103 text-sm leading-tight font-normal tracking-normal text-[#8C8C8C] sm:text-base;
+				@apply max-w-103 text-sm leading-normal text-muted sm:text-[0.9375rem];
 			}
 		}
 

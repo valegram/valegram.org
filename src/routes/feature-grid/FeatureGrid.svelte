@@ -1,5 +1,4 @@
 <script>
-	import SoonBadge from "#lib/SoonBadge.svelte";
 	import img03 from "./03.avif";
 	import img32 from "./32.avif";
 	import img39 from "./39.avif";
@@ -8,9 +7,8 @@
 	import img34 from "./34.avif";
 	import img36 from "./36.avif";
 	import img22 from "./22.avif";
-	import img14 from "./14.avif";
+	import img33 from "./33.avif";
 	import img06 from "./06.avif";
-	import img16 from "./16.avif";
 	import img31 from "./31.avif";
 </script>
 
@@ -92,34 +90,28 @@
 			<h2>All app icons unlocked</h2>
 			<p>All premium-locked app icons unlocked</p>
 		</div>
-		<img src={img14} alt="" width="128" />
+		<img src={img31} alt="" width="128" />
 	</div>
 	<div class="feature">
 		<div>
 			<h2>Screen protection removed</h2>
-			<p>
-				Screenshot and screen record protected channels and chats <SoonBadge />
-			</p>
+			<p>Screenshot and screen record protected channels and chats</p>
 		</div>
-		<img src={img06} alt="" width="128" />
+		<img src={img31} alt="" width="128" />
 	</div>
 	<div class="feature">
 		<div>
-			<h2>Local voice messages STT</h2>
-			<p>
-				Local transcribation using Telegram's own free AI models <SoonBadge />
-			</p>
+			<h2>Stories hidden</h2>
+			<p>Turn off stories using a toggle in the app settings</p>
 		</div>
-		<img src={img16} alt="" width="128" />
+		<img src={img33} alt="" width="128" />
 	</div>
 	<div class="feature">
 		<div>
 			<h2>See deleted messages</h2>
-			<p>
-				All deleted messages are archived locally, just in case <SoonBadge />
-			</p>
+			<p>All deleted messages are archived locally, just in case</p>
 		</div>
-		<img src={img31} alt="" width="128" />
+		<img src={img06} alt="" width="128" />
 	</div>
 </div>
 
@@ -127,21 +119,22 @@
 	@reference "../layout.css";
 
 	.grid .feature {
-		@apply flex justify-between gap-8 bg-white p-6 sm:flex-col sm:items-end sm:gap-1 sm:p-4;
+		@apply flex justify-between gap-4 bg-white p-4 xs:gap-6 xs:p-6 sm:flex-col sm:items-end sm:gap-1 sm:p-4;
 
 		& > div {
-			@apply flex w-full flex-col gap-3;
+			@apply flex w-full flex-col gap-1.5;
 
 			h2 {
-				@apply w-full text-xl leading-5.5 font-semibold tracking-normal text-[#4A422D] xs:text-2xl xs:leading-6 md:max-lg:text-xl lg:leading-5;
+				@apply w-full text-lg leading-[1.2] font-semibold tracking-[-0.01em] text-ink sm:text-xl md:max-lg:text-lg;
 			}
 
 			p {
-				@apply min-h-14.25 w-full text-sm leading-tight font-normal tracking-normal text-[#8C8C8C] px480:text-base md:max-lg:text-sm;
+				@apply min-h-[3lh] w-full text-sm leading-[1.4] text-muted px480:text-[0.9375rem] md:max-lg:text-sm;
 			}
 		}
 
 		img {
+			@apply w-24 shrink-0 xs:w-28 px480:w-32;
 			max-width: 100%;
 			aspect-ratio: 1 / 1;
 			height: fit-content;

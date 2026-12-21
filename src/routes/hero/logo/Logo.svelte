@@ -9,7 +9,7 @@
 		<div class="flex flex-col items-center gap-1.5 text-center">
 			<ValegramWordmark />
 			<p
-				class="text-center font-sans text-xl leading-[29.6px] font-normal tracking-normal text-[#8C8C8C]"
+				class="text-center font-sans text-lg leading-snug font-normal text-muted"
 			>
 				bullshit-free Telegram fork
 			</p>
