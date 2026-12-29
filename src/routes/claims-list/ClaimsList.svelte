@@ -26,7 +26,7 @@
 			<p>
 				Valegram does not add any features or anything else beside its set goal
 				— remove bullshit from Telegram. You can <a
-					href="https://git.valegram.org/valegram/valegram-android/compare/upstream...master"
+					href="https://git.valegram.org/valegram/valegram-android/compare/upstream...main"
 				>
 					audit the entire diff
 				</a> in one evening or feed it to your favorite AI.
